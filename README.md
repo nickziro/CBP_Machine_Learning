@@ -29,3 +29,11 @@ Run from the project root:
    `raw_data/`. It needs a Census API key in `CENSUS_API_KEY` (set it in
    `~/.Renviron`).
 2. `scripts/describe_texas_327320.R` writes tables and figures to `output/texas/`.
+
+Schools near the Houston plants:
+
+1. `scripts/download_schools_nces.R` downloads Texas public and charter school
+   locations from NCES into `raw_data/` (no key needed).
+2. `scripts/houston_cbp_school_distances.R` computes the distance from each
+   confirmed Houston plant to every school within 3 miles and writes the
+   results to `output/houston/`.
