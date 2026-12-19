@@ -14,6 +14,8 @@
 #                                          the radius, with the distance
 #     houston_cbp_school_summary_3mi.csv - one row per plant (all 131): number
 #                                          of schools nearby and the nearest one
+#     houston_cbp_closest_school.csv     - one row per plant: its closest school
+#                                          at any distance (not capped at 3 mi)
 #
 # Distances are straight-line ("as the crow flies"), point to point. Both sets
 # of coordinates are projected to Texas South Central state plane (NAD83,
@@ -143,6 +145,30 @@ names(summary_tab)[names(summary_tab) == "enrollment_total"] <- paste0("enrollme
 
 write.csv(summary_tab,
           file.path(out_dir, paste0("houston_cbp_school_summary_", tag, ".csv")),
+          row.names = FALSE, na = "")
+
+# ---- closest school to every plant, whatever the distance --------------------
+# (unlike the summary above, this is not limited to the radius, so all plants
+# have a row; used by scripts/map_houston_cbp_nearest_school.R)
+
+j <- apply(d, 1, which.min)
+closest <- data.frame(
+  RN             = plants$RN,
+  plant_lat      = plants$plant_lat,
+  plant_lon      = plants$plant_lon,
+  NCESSCH        = schools$NCESSCH[j],
+  school_name    = schools$SCH_NAME[j],
+  district_name  = schools$LEA_NAME[j],
+  charter        = schools$charter[j],
+  school_level   = schools$SCHOOL_LEVEL[j],
+  enrollment     = schools$TOTAL[j],
+  school_lat     = schools$LATCOD[j],
+  school_lon     = schools$LONCOD[j],
+  distance_m     = round(d[cbind(seq_along(j), j)], 1),
+  distance_miles = round(d[cbind(seq_along(j), j)] / m_per_mile, 4),
+  stringsAsFactors = FALSE
+)
+write.csv(closest, file.path(out_dir, "houston_cbp_closest_school.csv"),
           row.names = FALSE, na = "")
 
 # ---- report ------------------------------------------------------------------
