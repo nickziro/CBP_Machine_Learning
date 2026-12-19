@@ -3,6 +3,8 @@
 # which document where each file came from.
 raw_data/*
 !raw_data/*.md
+# Machine-specific pointer to the raw data folder (see README).
+raw_data_path.txt
 
 # ---- Large binaries in the project root (not code or script output) ---------
 # Delete a line below if you want that file in the repo.

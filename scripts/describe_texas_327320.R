@@ -48,7 +48,9 @@ state_name     <- "Texas"
 n_counties     <- 254            # number of counties in Texas
 last_full_year <- 2016           # last year before the "<3 establishments" rule
 naics_code     <- "327320"
-raw_dir        <- "raw_data"
+# Raw data lives outside the repo: raw_data_path.txt (not in git) holds its folder.
+raw_dir        <- if (file.exists("raw_data_path.txt"))
+                    trimws(readLines("raw_data_path.txt", n = 1, warn = FALSE)) else "raw_data"
 out_dir        <- file.path("output", "texas")
 base_url       <- "https://api.census.gov/data"
 

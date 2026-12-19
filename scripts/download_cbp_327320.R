@@ -34,7 +34,9 @@ library(jsonlite)
 
 naics_code <- "327320"
 years      <- 1998:2023   # 1998 is the first NAICS year; earlier years use SIC
-out_dir    <- "raw_data"
+# Raw data lives outside the repo: raw_data_path.txt (not in git) holds its folder.
+out_dir    <- if (file.exists("raw_data_path.txt"))
+                trimws(readLines("raw_data_path.txt", n = 1, warn = FALSE)) else "raw_data"
 base_url   <- "https://api.census.gov/data"
 
 api_key <- Sys.getenv("CENSUS_API_KEY")
