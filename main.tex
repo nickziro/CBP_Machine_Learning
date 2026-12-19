@@ -2,6 +2,7 @@
 \usepackage[margin=1in]{geometry}
 \usepackage{graphicx}
 \usepackage{booktabs}
+\usepackage{float}
 
 \title{Concrete Batch Plants}
 \author{}
@@ -10,15 +11,105 @@
 \begin{document}
 \maketitle
 
-\section{Introduction}
+% Figures are read straight from output/, which the R scripts in scripts/
+% write to. Re-run the scripts, push to GitHub, pull in Overleaf.
 
-% Figures and tables are read straight from output/, which the R scripts in
-% scripts/ write to. Re-run the scripts, push to GitHub, pull in Overleaf.
+\section{Ready-mix concrete plants in Texas}
 
-\begin{figure}[ht]
+\subsection{Statewide counts and what the public data cover}
+
+Figure~\ref{fig:tx-by-year} shows the number of ready-mix concrete
+establishments in Texas (NAICS 327320) from the Census Bureau's County
+Business Patterns, 1998 to 2023. The solid line is the statewide total. It
+stays between about 420 and 500 establishments from 1998 to 2016, then rises
+steadily to 794 in 2023. These are employer establishments, that is, locations
+with paid employees.
+
+The two dashed lines add up the counts that are published for individual
+counties and ZIP codes. Through 2016 both match the statewide total almost
+exactly, so the local data are complete. Starting in 2017 the Census Bureau no
+longer publishes any cell with fewer than three establishments. From then on
+the county file accounts for only 78 to 82 percent of the statewide total, and
+the ZIP code file for 21 to 34 percent. The gap is the number of plants located
+in places with only one or two plants.
+
+\begin{figure}[H]
   \centering
-  \includegraphics[width=0.8\textwidth]{output/texas/tx_establishments_by_year.png}
-  \caption{Ready-mix concrete plants in Texas by year.}
+  \includegraphics[width=0.9\textwidth]{output/texas/tx_establishments_by_year.png}
+  \caption{Ready-mix concrete establishments in Texas, 1998--2023: statewide
+  total and the sums of published county and ZIP code counts.}
+  \label{fig:tx-by-year}
+\end{figure}
+
+\subsection{Where the small-count counties are}
+
+Figure~\ref{fig:tx-county-map} classifies the 254 Texas counties by their
+yearly plant counts over 1998 to 2016, the period in which every county count
+is observed. In 74 counties there was no plant in any year. In 47 counties
+there were one or two plants in every year, and in another 66 counties there
+were never more than two plants, with none in some years. Only 67 counties had
+three or more plants in at least one year.
+
+The map shows how much of the state is affected by the 2017 disclosure rule.
+The 113 counties in the two blue classes are the ones whose plants drop out of
+the published county data from 2017 onward. They are spread across the state,
+while the counties with three or more plants lie mostly in the eastern half of
+the state, around the large metropolitan areas and along the Gulf Coast.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.9\textwidth]{output/texas/tx_county_map_1998_2016.png}
+  \caption{Texas counties by number of ready-mix concrete plants per year,
+  1998--2016.}
+  \label{fig:tx-county-map}
+\end{figure}
+
+\subsection{Plants in counties with one or two plants}
+
+Figure~\ref{fig:tx-small-counties} tracks the number of plants located in
+counties that have only one or two plants. Through 2016 this is counted
+directly from the county data. It declines from 147 plants in 1998, which is
+35 percent of the state total, to 115 plants in 2016, or 23 percent.
+
+From 2017 these counties are no longer published, so the number is implied: it
+is the statewide total minus the plants in the counties that are published. As
+a check, the same calculation applied to 1998--2016 reproduces the directly
+counted number in every year. The implied count is 112 plants in 2017 and 140
+in 2023. Because the statewide total grew faster, the share of Texas plants in
+these counties continued to fall, to about 18 percent in 2023.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.9\textwidth]{output/texas/tx_plants_in_small_counties.png}
+  \caption{Plants in Texas counties with one or two plants: counted directly
+  through 2016, implied from the statewide total from 2017.}
+  \label{fig:tx-small-counties}
+\end{figure}
+
+\section{Houston plants and nearby schools}
+
+Figure~\ref{fig:houston-schools} maps the 131 confirmed concrete batch plants
+in the Houston area together with the closest public school to each one,
+charter schools included. Plant locations come from TCEQ permit records as of
+mid-2021 and were each checked by hand. School locations are the geocoded
+street addresses reported by the National Center for Education Statistics for
+the 2024--25 school year. A line joins each plant to its closest school.
+Because neighboring plants often share the same closest school, the 131 plants
+are linked to 89 different schools, of which 14 are charter schools.
+
+Distances are straight-line distances between the plant and the school
+address. The median plant is 0.84 miles from its closest school, the closest
+pair is 0.23 miles apart, and only two plants have no school within 3 miles.
+Counting every school within 3 miles of a plant, and not only the closest one,
+gives 2,647 plant--school pairs involving 850 different schools, with a median
+of 17 schools per plant.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{output/houston/houston_cbp_closest_school_map.png}
+  \caption{Confirmed concrete batch plants in the Houston area and the closest
+  public or charter school to each.}
+  \label{fig:houston-schools}
 \end{figure}
 
 \end{document}
