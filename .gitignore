@@ -1,0 +1,36 @@
+# ---- Raw data: stays in Dropbox only ----------------------------------------
+# Everything in raw_data/ is ignored except the provenance notes (*.md),
+# which document where each file came from.
+raw_data/*
+!raw_data/*.md
+
+# ---- Large binaries in the project root (not code or script output) ---------
+# Delete a line below if you want that file in the repo.
+*.pptx
+/CBP_Bloomington.png
+
+# ---- R / RStudio ------------------------------------------------------------
+.Rhistory
+.RData
+.Rapp.history
+.Renviron
+.Rproj.user/
+
+# ---- LaTeX build files ------------------------------------------------------
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+/main.pdf
+
+# ---- Windows / Dropbox ------------------------------------------------------
+desktop.ini
+Thumbs.db
+.dropbox
+.dropbox.attr
+*conflicted copy*

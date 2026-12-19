@@ -1,0 +1,24 @@
+# CBP Machine Learning
+
+Code, output, and paper draft for work on concrete batch plants
+(NAICS 327320, ready-mix concrete manufacturing).
+
+## Layout
+
+| Path        | Contents                                                        | In GitHub? |
+|-------------|-----------------------------------------------------------------|------------|
+| `scripts/`  | R scripts                                                       | yes        |
+| `output/`   | Tables and figures written by the scripts                       | yes        |
+| `main.tex`  | Paper draft (synced with Overleaf)                              | yes        |
+| `raw_data/` | Raw data. Only the provenance notes (`*_README.md`) are tracked | notes only |
+
+The raw data lives in the Dropbox copy of this folder and is never committed.
+
+## Reproducing
+
+Run from the project root:
+
+1. `scripts/download_cbp_327320.R` downloads County Business Patterns data into
+   `raw_data/`. It needs a Census API key in `CENSUS_API_KEY` (set it in
+   `~/.Renviron`).
+2. `scripts/describe_texas_327320.R` writes tables and figures to `output/texas/`.
