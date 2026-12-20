@@ -82,6 +82,10 @@ Public and private schools compared, for both areas:
    any point. The script therefore also reports how far the closest private
    school would be if private schools were a random draw of all school
    locations.
+4. `scripts/map_cbp_nearest_private_school.R` draws, for each area, a companion
+   to the public school map: each plant joined to its closest private school.
+   It uses the county outlines and freeways that the two public school map
+   scripts download, so run those first.
 
 The scripts need the R packages `jsonlite` and `sf`.
 
