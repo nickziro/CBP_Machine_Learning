@@ -115,6 +115,10 @@ almost no oil and gas sites):
    wells. It writes the comparison to `output/placebo_ogim_vs_cbp_houston.csv`,
    with one histogram figure. Run it after the Houston plant distance script
    and the comparison script above, because it reads their output.
+3. `scripts/map_houston_cbp_ogim_facilities.R` maps the plants together with
+   the oil and gas facilities (wells are not drawn). It uses the county
+   outlines and freeways that the Houston school map script downloads, so run
+   that script first.
 
 The scripts need the R packages `jsonlite` and `sf`.
 
