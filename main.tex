@@ -136,4 +136,63 @@ around a plant covers a larger area and therefore contains more schools.
   \label{fig:houston-hist}
 \end{figure}
 
+\section{Cook County plants and nearby schools}
+
+This section repeats the Houston analysis for Cook County, Illinois, the
+county that contains Chicago. Plant locations come from an Illinois
+Environmental Protection Agency listing of air permits and registrations for
+ready-mix concrete facilities, obtained through a Freedom of Information Act
+request. The listing has 97 facilities in Cook County. Of these, 62 have
+ceased operation. The remaining 35 hold a granted permit or registration and
+have no cease date, and these active plants are the ones used here, to match
+the Houston list of operating plants. Unlike the Houston locations, the
+Illinois coordinates are taken as reported and have not been checked by hand.
+School locations are again from the National Center for Education Statistics
+for the 2024--25 school year.
+
+Figure~\ref{fig:cook-schools} maps the 35 active plants together with the
+closest public school to each one, charter schools included. The 35 plants are
+linked to 32 different schools, of which one is a charter school.
+
+Plants in Cook County are closer to schools than plants in Houston. The median
+plant is 0.47 miles from its closest school, compared with 0.84 miles in
+Houston. The closest pair is 0.04 miles apart, about 60 metres, and no plant
+is more than 1.20 miles from a school. Counting every school within 3 miles of
+a plant gives 1,876 plant--school pairs involving 949 different schools, with
+a median of 41 schools per plant, compared with 17 in Houston. A school counts
+if it is within 3 miles, whichever county it is in; 24 of the pairs involve a
+school in a neighboring Illinois county. No active plant has an Indiana school
+within 3 miles.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.8\textwidth]{output/cook/cook_cbp_closest_school_map.png}
+  \caption{Active concrete batch plants in Cook County, Illinois, and the
+  closest public or charter school to each.}
+  \label{fig:cook-schools}
+\end{figure}
+
+\subsection{Distribution of distances}
+
+Figure~\ref{fig:cook-hist} shows how these distances are distributed, in
+quarter-mile bins. The left panel has one distance per plant, to its closest
+school. Of the 35 plants, 31 (89 percent) have a school within one mile and 20
+(57 percent) have one within half a mile. The most common distance is between
+a quarter mile and half a mile. One plant is within a quarter mile of a
+school, and 4 are more than a mile from the nearest one.
+
+The right panel counts every school within 3 miles of a plant. As in Houston,
+the number of pairs rises with distance, from 2 pairs under a quarter mile to
+306 pairs between 2.75 and 3 miles, largely because each successive ring
+around a plant covers a larger area.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{output/cook/cook_cbp_school_distance_hist.png}
+  \caption{Distances between active Cook County concrete batch plants and
+  public or charter schools. Left: each plant's closest school. Right: all
+  schools within 3 miles of a plant.}
+  \label{fig:cook-hist}
+\end{figure}
+
 \end{document}

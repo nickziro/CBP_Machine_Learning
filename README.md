@@ -52,5 +52,22 @@ Schools near the Houston plants:
    downloads, so run that script first. On its first run it downloads the
    freeways from the Census Bureau (no key needed).
 
+Schools near the Cook County, Illinois (Chicago) plants, the same analysis as
+for Houston:
+
+1. `scripts/download_schools_nces.R` also downloads the Illinois and Indiana
+   schools. It skips a state whose file is already in the raw data folder.
+2. `scripts/cook_cbp_school_distances.R` computes the distances for every Cook
+   County plant in the Illinois EPA listing and writes the results to
+   `output/cook/`. The column `active` separates the 35 active plants from the
+   62 that have ceased.
+3. `scripts/hist_cook_cbp_school_distances.R` draws the histograms, for the
+   active plants.
+4. `scripts/map_cook_cbp_nearest_school.R` maps each active plant and its
+   closest school. On its first run it downloads county outlines and freeways
+   from the Census Bureau (no key needed).
+
+The scripts need the R packages `jsonlite` and `sf`.
+
 `scripts/raw_data_dir.R` is not run on its own. The other scripts use it to
 find the raw data folder.
