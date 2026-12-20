@@ -1,0 +1,5 @@
+"area","site","sites","median_closest_public_miles","mean_closest_public_miles","pct_public_within_half_mile","pct_public_within_1_mile","median_closest_private_miles","mean_closest_private_miles","pct_private_within_1_mile","pct_sites_private_farther","public_schools_within_10mi","private_schools_within_10mi","random_median_private_miles","random_median_low_2.5pct","random_median_high_97.5pct","p_median_random_labelling","wilcoxon_p_public_cbp_vs_gas","wilcoxon_p_private_cbp_vs_gas"
+"Houston","Concrete batch plants",131,0.837,0.957,19.1,61.8,2.299,2.458,11.5,90.8,1452,322,1.48,1.291,1.698,2e-04,6.44e-22,1.51e-11
+"Houston","Gas stations",1902,0.478,0.552,53.4,90.1,1.416,1.711,36.2,86.1,1539,333,1.025,0.962,1.096,2e-04,6.44e-22,1.51e-11
+"Cook County","Concrete batch plants",35,0.465,0.546,57.1,88.6,0.792,0.935,62.9,82.9,1891,572,0.752,0.641,0.888,0.218,1.12e-05,0.00922
+"Cook County","Gas stations",1118,0.327,0.377,78.3,98,0.613,0.74,74.3,78.5,1950,586,0.585,0.551,0.62,0.0662,1.12e-05,0.00922

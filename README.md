@@ -87,6 +87,19 @@ Public and private schools compared, for both areas:
    It uses the county outlines and freeways that the two public school map
    scripts download, so run those first.
 
+Gas stations as a placebo: how close are gas stations to schools, compared
+with the plants?
+
+1. `scripts/download_gas_stations_osm.R` downloads the gas stations that
+   OpenStreetMap has in Harris County and Cook County (no key needed). It skips
+   a county whose file is already in the raw data folder.
+2. `scripts/gas_station_school_distances.R` measures the distance from every
+   gas station to its closest public and closest private school, in the same
+   way as for the plants, and writes the comparison to
+   `output/placebo_gas_stations_vs_cbp.csv`, with one histogram figure per
+   area. Run it after the plant distance scripts and the comparison script
+   above, because it reads their output.
+
 The scripts need the R packages `jsonlite` and `sf`.
 
 `scripts/raw_data_dir.R` is not run on its own. The other scripts use it to

@@ -291,4 +291,88 @@ other school locations are. It does not show why. Private schools may be
 concentrated in neighborhoods where plants are not located, for reasons
 unrelated to the plants.
 
+\section{Gas stations as a placebo}
+
+To judge whether these distances are specific to concrete batch plants, the
+same measurements are repeated for gas stations, a kind of site that is
+common, commercial and found throughout both counties. Gas station locations
+are from OpenStreetMap, as mapped in December 2026: 2,002 entries in Harris
+County and 1,136 in Cook County. OpenStreetMap is compiled by volunteers and
+has no official count, but these numbers are close to the 1,909 and 1,036 gas
+station establishments that County Business Patterns report for the two
+counties in 2023. After removing stations not open to the public and stations
+entered twice, 1,902 gas stations remain in Harris County and 1,118 in Cook
+County. For each one, the distance to the closest public school and to the
+closest private school is measured exactly as for the plants.
+
+Table~\ref{tab:placebo} and Figures~\ref{fig:houston-placebo}
+and~\ref{fig:cook-placebo} compare the two kinds of site. Gas stations are
+closer to schools than concrete batch plants are, in both areas and for both
+kinds of school. In Houston the median gas station is 0.48 miles from its
+closest public school, against 0.84 miles for the median plant, and 53 percent
+of gas stations have a public school within half a mile, against 19 percent of
+plants. In Cook County the medians are 0.33 and 0.47 miles. All four
+differences between plants and gas stations are statistically significant in
+rank-sum tests. Concrete batch plants are therefore not unusually close to
+schools when compared with gas stations.
+
+\begin{table}[H]
+  \centering
+  \caption{Distance to the closest school: concrete batch plants and gas
+  stations.}
+  \label{tab:placebo}
+  \begin{tabular}{lrrrr}
+    \toprule
+    & \multicolumn{2}{c}{Houston / Harris County} & \multicolumn{2}{c}{Cook County} \\
+    \cmidrule(lr){2-3} \cmidrule(lr){4-5}
+    & Plants & Gas stations & Plants & Gas stations \\
+    \midrule
+    Sites                                   & 131  & 1,902 & 35   & 1,118 \\
+    \addlinespace
+    \emph{Closest public school} \\
+    Median distance (miles)                 & 0.84 & 0.48  & 0.47 & 0.33 \\
+    Within half a mile (percent)            & 19   & 53    & 57   & 78 \\
+    Within one mile (percent)               & 62   & 90    & 89   & 98 \\
+    \addlinespace
+    \emph{Closest private school} \\
+    Median distance (miles)                 & 2.30 & 1.42  & 0.79 & 0.61 \\
+    Farther than closest public (percent)   & 91   & 86    & 83   & 79 \\
+    Median under random labelling (miles)   & 1.48 & 1.03  & 0.75 & 0.59 \\
+    Share of draws at least as large        & 0.0002 & 0.0002 & 0.22 & 0.07 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+The placebo also bears on the comparison of public and private schools. In
+Harris County the closest private school to a gas station is farther away than
+the smaller number of private schools explains: the actual median is 1.42
+miles, the random draws give 1.03 miles, and none of the 5,000 draws reaches
+the actual value. This is the same pattern found for the Houston plants. It
+indicates that the result for the plants reflects where private schools are
+located within the county in general, and not something particular to
+concrete batch plants. In Cook County the pattern is weak for both kinds of
+site.
+
+Gas stations are a broad benchmark. They are located wherever people live and
+drive, so they are almost bound to be near schools. A comparison with another
+industrial land use would be a more demanding test.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{output/houston/houston_cbp_vs_gas_station_distance_hist.png}
+  \caption{Distance to the closest public school (left) and the closest
+  private school (right): Houston concrete batch plants (top) and Harris
+  County gas stations (bottom).}
+  \label{fig:houston-placebo}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{output/cook/cook_cbp_vs_gas_station_distance_hist.png}
+  \caption{Distance to the closest public school (left) and the closest
+  private school (right): active Cook County concrete batch plants (top) and
+  Cook County gas stations (bottom).}
+  \label{fig:cook-placebo}
+\end{figure}
+
 \end{document}
