@@ -109,6 +109,9 @@ Enrollment and student demographics of schools:
    It writes four tables and a figure to `output/houston/`. Run it after the
    Houston plant distance script, because it reads the plant locations from
    its output.
+4. `scripts/cook_school_demographics_near_cbp.R` makes the same comparison for
+   Cook County, with the active plants, and writes the same tables and figure
+   to `output/cook/`. Run it after the Cook County plant distance script.
 
 Gas stations as a placebo: how close are gas stations to schools, compared
 with the plants?

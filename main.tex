@@ -572,4 +572,83 @@ measured to where a student goes to school, not to where the student lives.
   \label{fig:demographics}
 \end{figure}
 
+\section{Who goes to school near a plant in Cook County}
+
+The same comparison is made for Cook County, with its 35 active plants. It
+covers 1,244 public schools with 666,530 students in kindergarten to grade 12
+and 426 private schools with 82,491. Left out are 49 public schools with no
+enrollment figure, nearly all of them special education schools, and 96 with
+no students in kindergarten to grade 12. As in Houston, about one student in
+nine attends a school within a mile of a plant: 11.1 percent of public school
+students and 10.0 percent of private school students.
+
+The differences are smaller than in Houston and mostly within what chance
+would give (Table~\ref{tab:demographics-cook} and
+Figure~\ref{fig:demographics-cook}). In public schools near a plant, 18
+percent of students are White, against 25 percent elsewhere, and this is the
+one gap that the random reassignments rarely reach ($p = 0.02$). Hispanic
+students are 45 percent near a plant and 40 percent elsewhere, in the same
+direction as in Houston but not distinguishable from chance ($p = 0.15$). The
+share of Black students is about the same, 26 and 25 percent. In private
+schools no gap is distinguishable from chance; the largest is for Hispanic
+students, 25 percent near a plant against 17 percent elsewhere ($p = 0.06$).
+
+\begin{table}[H]
+  \centering
+  \caption{Students in kindergarten to grade 12 in Cook County schools within
+  one mile of an active concrete batch plant and in other schools (percent of
+  students).}
+  \label{tab:demographics-cook}
+  \begin{tabular}{lrrrrrr}
+    \toprule
+    & \multicolumn{3}{c}{Public schools} & \multicolumn{3}{c}{Private schools} \\
+    \cmidrule(lr){2-4} \cmidrule(lr){5-7}
+    & Near & Other & $p$ & Near & Other & $p$ \\
+    \midrule
+    Schools                      & 157    & 1,087   &      & 44    & 382    & \\
+    Students                     & 73,821 & 592,709 &      & 8,235 & 74,256 & \\
+    \addlinespace
+    Hispanic                     & 44.5 & 39.7 & 0.15 & 25.2 & 16.7 & 0.06 \\
+    Black                        & 26.3 & 24.8 & 0.65 & 11.7 & 14.0 & 0.60 \\
+    White                        & 18.3 & 25.3 & 0.02 & 48.8 & 54.8 & 0.37 \\
+    Asian                        & 7.7  & 6.6  & 0.36 & 7.2  & 7.1  & 0.96 \\
+    Other or two or more races   & 3.1  & 3.6  & 0.25 & 7.1  & 7.4  & 0.89 \\
+    \addlinespace
+    Free or reduced-price lunch  & 65.1 & 66.1 & 0.72 &      &      & \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+The share of students eligible for free or reduced-price lunch is the same
+near a plant and elsewhere, 65 and 66 percent, but this comparison is not
+reliable. Illinois gives no lunch figure for 135 of the public schools, with
+16 percent of the students, and these are mostly in well-off suburban
+districts. They are unevenly spread: the figure is available for 93 percent
+of the students near a plant and 83 percent of the others. Since the missing
+schools are likely to have few eligible students, the share among the other
+schools is overstated, and the true gap is probably positive, as in Houston.
+Its size cannot be recovered from these data.
+
+Looking at distance instead of the one-mile limit gives a somewhat clearer
+picture. Among public school students, 8.3 percent of White students attend a
+school within a mile of a plant, against 12.3 percent of Hispanic, 11.6
+percent of Black and 12.7 percent of Asian students. Within two miles the
+shares are 27 percent of White students against 37 percent of Hispanic and 41
+percent of Black students.
+
+The limitations given for Houston apply here too. In addition, the Cook
+County plant locations have not been checked by hand, and the county has only
+35 active plants, so each comparison rests on fewer plants.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{output/cook/cook_school_demographics_near_cbp.png}
+  \caption{Students in kindergarten to grade 12 in Cook County schools within
+  one mile of an active concrete batch plant (orange) and in other schools
+  (gray), as a percent of students. Low income is eligibility for free or
+  reduced-price lunch, available for public schools only and missing for
+  schools with 16 percent of the students.}
+  \label{fig:demographics-cook}
+\end{figure}
+
 \end{document}

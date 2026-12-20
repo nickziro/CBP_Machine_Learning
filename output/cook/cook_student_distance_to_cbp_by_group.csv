@@ -1,0 +1,20 @@
+"kind","group","k12_students","median_miles_to_closest_plant","mean_miles_to_closest_plant","pct_within_half_mile","pct_within_1_mile","pct_within_2_miles"
+"Public","All students",666530,2.56,2.75,1.8,11.1,35.3
+"Public","Hispanic",268308,2.51,2.62,2.2,12.3,37
+"Public","Black",166605,2.24,2.46,1.8,11.6,41.2
+"Public","White",163511,3.05,3.16,1.2,8.3,27.1
+"Public","Asian",44727,2.77,2.93,2.3,12.7,34.9
+"Public","Other or two or more races",23379,2.82,2.93,1.5,9.9,32.8
+"Public","Low income (free or reduced-price lunch)",370692,2.43,2.54,2,12.1,38.9
+"Private","All students",82491,2.64,2.75,1.9,10,37.8
+"Private","Hispanic",14476,2.47,2.59,0.3,14.3,41.8
+"Private","Black",11384,2.37,2.55,2.8,8.5,43.7
+"Private","White",44716,2.86,2.87,2.2,9,33.4
+"Private","Asian",5844,2.41,2.57,2.2,10.2,45.2
+"Private","Other or two or more races",6071,2.63,2.73,2.1,9.6,42.8
+"Public and private","All students",749021,2.58,2.75,1.9,11,35.6
+"Public and private","Hispanic",282784,2.51,2.62,2.1,12.4,37.2
+"Public and private","Black",177989,2.24,2.47,1.9,11.4,41.4
+"Public and private","White",208227,2.98,3.1,1.4,8.4,28.5
+"Public and private","Asian",50571,2.74,2.89,2.3,12.4,36.1
+"Public and private","Other or two or more races",29450,2.81,2.89,1.6,9.9,34.8
