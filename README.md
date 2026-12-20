@@ -12,14 +12,22 @@ Code, output, and paper draft for work on concrete batch plants
 | `main.tex`  | Paper draft (synced with Overleaf)                              | yes        |
 | `raw_data/` | Raw data. Only the provenance notes (`*_README.md`) are tracked | notes only |
 
-The raw data lives in Dropbox and is never committed. To tell the scripts where
-it is, create a one-line file `raw_data_path.txt` in the project root containing
-the full path to the raw data folder, for example:
+The raw data lives in a shared Dropbox folder and is never committed.
+
+## Setup on each machine
+
+This project is used by several co-authors on several machines, and the Dropbox
+folder sits at a different path on each one. No path is therefore written into
+the scripts. Instead, once per machine (and per co-author), create a one-line
+file `raw_data_path.txt` in the project root containing the full path to the
+raw data folder on that machine, for example:
 
     C:/Users/<you>/Dropbox/IU_Bloomington/CBP_Machine_Learning/raw_data
+    /Users/<you>/Dropbox/CBP_Machine_Learning/raw_data
 
-That file is ignored by git, so each machine keeps its own. Without it, the
-scripts look for a `raw_data/` folder inside the project.
+Use forward slashes, also on Windows. The file is ignored by git, so it is never
+pushed and never overwrites anyone else's: each machine keeps its own. Without
+it, the scripts look for a `raw_data/` folder inside the project.
 
 ## Reproducing
 

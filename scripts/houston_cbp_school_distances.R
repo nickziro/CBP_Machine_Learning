@@ -34,8 +34,9 @@ keep_status   <- c("Open", "New")   # drops "Inactive" and "Future" schools
 drop_virtual  <- TRUE               # drops fully virtual schools (no campus)
 
 # Raw data lives outside the repo: raw_data_path.txt (not in git) holds its folder.
-raw_dir <- if (file.exists("raw_data_path.txt"))
-             trimws(readLines("raw_data_path.txt", n = 1, warn = FALSE)) else "raw_data"
+source("scripts/raw_data_dir.R")
+raw_dir <- raw_data_dir()
+need_raw_files(raw_dir, c("Houston_confirmed_CBPs.txt", "nces_public_schools_texas.csv"))
 out_dir <- file.path("output", "houston")
 dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
 

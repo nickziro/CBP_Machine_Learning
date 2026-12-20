@@ -33,8 +33,9 @@ ink         <- "#191919"
 ink_soft    <- "#666666"
 
 # Raw data lives outside the repo: raw_data_path.txt (not in git) holds its folder.
-raw_dir <- if (file.exists("raw_data_path.txt"))
-             trimws(readLines("raw_data_path.txt", n = 1, warn = FALSE)) else "raw_data"
+source("scripts/raw_data_dir.R")
+raw_dir <- raw_data_dir()
+need_raw_files(raw_dir, "texas_county_boundaries.geojson")
 out_dir <- file.path("output", "houston")
 
 # ---- read --------------------------------------------------------------------

@@ -29,8 +29,8 @@ fields  <- c("NCESSCH", "SURVYEAR", "SCH_NAME", "LEAID", "LEA_NAME",
 page    <- 2000                       # the service returns at most 2000 rows
 
 # Raw data lives outside the repo: raw_data_path.txt (not in git) holds its folder.
-out_dir <- if (file.exists("raw_data_path.txt"))
-             trimws(readLines("raw_data_path.txt", n = 1, warn = FALSE)) else "raw_data"
+source("scripts/raw_data_dir.R")
+out_dir <- raw_data_dir()
 dir.create(out_dir, showWarnings = FALSE)
 
 query <- function(...) {
