@@ -355,7 +355,8 @@ site.
 
 Gas stations are a broad benchmark. They are located wherever people live and
 drive, so they are almost bound to be near schools. A comparison with another
-industrial land use would be a more demanding test.
+industrial land use is a more demanding test, and is made in the next section
+for Houston.
 
 \begin{figure}[H]
   \centering
@@ -373,6 +374,99 @@ industrial land use would be a more demanding test.
   private school (right): active Cook County concrete batch plants (top) and
   Cook County gas stations (bottom).}
   \label{fig:cook-placebo}
+\end{figure}
+
+\section{Oil and gas sites as a placebo in Houston}
+
+The second placebo is an industrial one. Oil and gas sites in Harris County
+are taken from the Oil and Gas Infrastructure Mapping (OGIM) database, version
+3.1, of Environmental Defense Fund and MethaneSAT, which brings together
+public records of oil and gas infrastructure. The comparison is made for
+Houston only, because Cook County has almost no oil and gas sites.
+
+OGIM has 5,487 records in Harris County. They are divided into three groups.
+The first is facilities: 9 refineries, 52 petroleum terminals, 19 pipeline
+pumping stations, 4 natural gas compressor stations and 3 underground gas
+storage sites, 87 in all after removing one dismantled terminal and three
+sites entered twice. These are industrial sites whose location a firm chose,
+and they are the closest counterpart to a concrete batch plant. The second
+group is the 1,122 wells in use: wells that have been drilled and are not
+plugged. The third is the 3,870 plugged wells and dry holes, which are no
+longer working sites and are shown for completeness. Locations that were
+permitted but never drilled and wells in Galveston Bay are left out. The
+location of a well is set by where the oil and gas are, and not chosen as a
+plant's location is, so the wells answer a somewhat different question from
+the facilities.
+
+Table~\ref{tab:placebo-ogim} and Figure~\ref{fig:houston-placebo-ogim} give
+the results. Concrete batch plants are closer to public schools than oil and
+gas facilities are. The median plant is 0.84 miles from its closest public
+school and the median facility 1.04 miles, and 19 percent of plants have a
+public school within half a mile, against 9 percent of facilities. The
+difference is statistically significant in a rank-sum test ($p = 0.002$).
+Wells in use are about as far from public schools as the facilities are, with
+a median of 1.07 miles, and also farther than the plants ($p < 0.001$). Only
+the plugged wells are at a similar distance to the plants (median 0.89 miles,
+$p = 0.39$).
+
+The two placebos therefore place the plants in between. Concrete batch plants
+are farther from public schools than gas stations are, and closer than oil and
+gas sites are. The differences from the oil and gas sites are moderate, about
+a fifth of a mile at the median.
+
+\begin{table}[H]
+  \centering
+  \caption{Distance to the closest school in Houston: concrete batch plants
+  and oil and gas sites.}
+  \label{tab:placebo-ogim}
+  \begin{tabular}{lrrrr}
+    \toprule
+    & & Oil and gas & Wells & Plugged \\
+    & Plants & facilities & in use & wells \\
+    \midrule
+    Sites                                   & 131  & 87   & 1,122 & 3,870 \\
+    \addlinespace
+    \emph{Closest public school} \\
+    Median distance (miles)                 & 0.84 & 1.04 & 1.07  & 0.89 \\
+    Within half a mile (percent)            & 19   & 9    & 14    & 21 \\
+    Within one mile (percent)               & 62   & 45   & 46    & 57 \\
+    Rank-sum test against plants ($p$)      &      & 0.002 & 0.0004 & 0.39 \\
+    \addlinespace
+    \emph{Closest private school} \\
+    Median distance (miles)                 & 2.30 & 2.26 & 1.65  & 1.70 \\
+    Farther than public (percent)           & 91   & 95   & 79    & 85 \\
+    Median, random labelling (miles)        & 1.48 & 1.72 & 1.59  & 1.56 \\
+    Share of draws at least as large        & 0.0002 & 0.014 & 0.32 & 0.17 \\
+    Rank-sum test against plants ($p$)      &      & 0.13 & $<0.001$ & $<0.001$ \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+For private schools the picture differs between the groups. The facilities
+are as far from private schools as the plants are (medians of 2.26 and 2.30
+miles), and, as for the plants and the gas stations, farther than the smaller
+number of private schools explains: the random draws give 1.72 miles, and
+only 1.4 percent of them reach the actual value. The wells are closer to
+private schools than the plants are (a median of 1.65 miles for wells in
+use), and for them the distance is what the number of private schools would
+lead one to expect. The pattern found for the plants is thus shared by the
+other sites that firms place, facilities and gas stations, but not by wells.
+
+Three limitations apply. The facilities number only 87, and many of them lie
+together along the Houston Ship Channel. Wells lie in clusters within oil
+fields, so they are far from being independent observations, and the tests
+do not allow for this. And a refinery or terminal that covers hundreds of
+acres enters as a single point, so the distance from its edge to a school is
+shorter than the one measured here.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.9\textwidth]{output/houston/houston_cbp_vs_ogim_distance_hist.png}
+  \caption{Distance to the closest public school (left) and the closest
+  private school (right): Houston concrete batch plants (top), Harris County
+  oil and gas facilities (middle) and Harris County oil and gas wells in use
+  (bottom).}
+  \label{fig:houston-placebo-ogim}
 \end{figure}
 
 \end{document}

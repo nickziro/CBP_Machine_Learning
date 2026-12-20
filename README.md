@@ -100,6 +100,22 @@ with the plants?
    area. Run it after the plant distance scripts and the comparison script
    above, because it reads their output.
 
+Oil and gas sites as a second placebo, for Houston only (Cook County has
+almost no oil and gas sites):
+
+1. `scripts/download_ogim_harris.R` downloads the Harris County records of the
+   Oil and Gas Infrastructure Mapping (OGIM) database, version 3.1 (no key
+   needed). It reads them straight from Zenodo, without downloading the whole
+   3.8 GB file, which takes a few minutes. It uses the county outlines that
+   `scripts/describe_texas_327320.R` downloads, so run that script first.
+2. `scripts/ogim_school_distances.R` measures the distance from every oil and
+   gas site to its closest public and closest private school, in the same way
+   as for the plants, separately for facilities (refineries, terminals,
+   pumping and compressor stations, gas storage), wells in use, and plugged
+   wells. It writes the comparison to `output/placebo_ogim_vs_cbp_houston.csv`,
+   with one histogram figure. Run it after the Houston plant distance script
+   and the comparison script above, because it reads their output.
+
 The scripts need the R packages `jsonlite` and `sf`.
 
 `scripts/raw_data_dir.R` is not run on its own. The other scripts use it to

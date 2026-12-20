@@ -1,0 +1,5 @@
+"area","site","sites","median_closest_public_miles","mean_closest_public_miles","pct_public_within_half_mile","pct_public_within_1_mile","median_closest_private_miles","mean_closest_private_miles","pct_private_within_1_mile","pct_sites_private_farther","public_schools_within_10mi","private_schools_within_10mi","random_median_private_miles","random_median_low_2.5pct","random_median_high_97.5pct","p_median_random_labelling","wilcoxon_p_public_vs_cbp","wilcoxon_p_private_vs_cbp"
+"Houston","Concrete batch plants",131,0.837,0.957,19.1,61.8,2.299,2.458,11.5,90.8,1452,322,1.48,1.291,1.698,2e-04,NA,NA
+"Houston","Oil and gas facilities",87,1.043,1.186,9.2,44.8,2.256,2.842,8,95.4,1204,228,1.719,1.442,2.189,0.014,0.00238,0.131
+"Houston","Wells in use",1122,1.067,1.078,14.4,45.8,1.651,1.873,17.7,79.2,1500,330,1.593,1.344,1.95,0.319,0.000353,1.45e-07
+"Houston","Plugged wells and dry holes",3870,0.89,1.047,21.4,56.7,1.7,2.02,19.3,84.9,1540,333,1.564,1.343,1.889,0.165,0.39,3.64e-06
