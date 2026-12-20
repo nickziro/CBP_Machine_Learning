@@ -43,5 +43,14 @@ Schools near the Houston plants:
 1. `scripts/download_schools_nces.R` downloads Texas public and charter school
    locations from NCES into `raw_data/` (no key needed).
 2. `scripts/houston_cbp_school_distances.R` computes the distance from each
-   confirmed Houston plant to every school within 3 miles and writes the
-   results to `output/houston/`.
+   confirmed Houston plant to every school within 3 miles, and to its closest
+   school at any distance, and writes the results to `output/houston/`.
+3. `scripts/hist_houston_cbp_school_distances.R` draws the histograms of those
+   distances and writes the bin counts.
+4. `scripts/map_houston_cbp_nearest_school.R` maps each plant and its closest
+   school. It uses the county outlines that `scripts/describe_texas_327320.R`
+   downloads, so run that script first. On its first run it downloads the
+   freeways from the Census Bureau (no key needed).
+
+`scripts/raw_data_dir.R` is not run on its own. The other scripts use it to
+find the raw data folder.
