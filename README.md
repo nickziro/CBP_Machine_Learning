@@ -87,6 +87,22 @@ Public and private schools compared, for both areas:
    It uses the county outlines and freeways that the two public school map
    scripts download, so run those first.
 
+Enrollment and student demographics of schools (downloaded, not yet used in
+the analysis):
+
+1. `scripts/download_public_school_characteristics.R` downloads, for the
+   public schools of the three states, every column of the NCES layer that
+   `scripts/download_schools_nces.R` takes the locations from (no key needed):
+   enrollment by grade, students by race, ethnicity and sex, students eligible
+   for free or reduced-price lunch, and teachers. The files join to the public
+   school files on the school ID, `NCESSCH`. Run it after
+   `scripts/download_schools_nces.R`.
+2. `scripts/download_pss_private_schools.R` downloads the Private School
+   Universe Survey, school year 2023-24, for the three states (no key needed):
+   enrollment by grade, students by race and ethnicity, religious affiliation
+   and kind of school. The files join to the private school locations on the
+   school ID, `PPIN`.
+
 Gas stations as a placebo: how close are gas stations to schools, compared
 with the plants?
 

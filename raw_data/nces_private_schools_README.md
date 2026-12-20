@@ -32,7 +32,7 @@ NCES replaces the "Current" layer when a new survey year is released. The script
 |---|---|---|---|
 | Private schools | 1,330 | 971 | 590 |
 | Missing coordinates | 0 | 0 | 0 |
-| In Harris County | 239 | | |
+| In Harris County | 238 | | |
 | In Cook County | | 426 | |
 | In Lake County, Indiana | | | 41 |
 
@@ -41,7 +41,7 @@ For comparison, the public school files have 1,164 operating schools in Harris C
 ## Caveats
 
 - **Coverage is incomplete.** The PSS is voluntary. Schools that did not respond, and schools NCES did not know of, are absent, and small or unaffiliated schools are the most likely to be missing. The number of private schools near a plant is therefore a lower bound, and a plant's closest private school may in fact be nearer than the one found here. The public school files, by contrast, are close to a complete count.
-- **Locations only.** There is no enrollment, grade span, school level, religious affiliation or operating status. Those are in the PSS survey data file, which NCES publishes separately and which can be joined on `PPIN`. It has not been downloaded.
+- **Locations only.** There is no enrollment, grade span, school level or religious affiliation. Those are in the PSS survey data file, which NCES publishes separately and which joins on `PPIN`: see `nces_pss_2023_24_README.md`.
 - **Different year from the public schools.** Private schools are 2023-2024; public schools are 2024-2025; the Houston plant list reflects mid-2021.
 - The county code format differs from the public files, where `CNTY` is the 5-digit code.
 - Coordinates are address geocodes, a single point per school, and have not been checked by hand.
