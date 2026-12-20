@@ -1,0 +1,12 @@
+"kind","near_miles","group","pct_near","pct_other","difference_points","random_low_2.5pct","random_high_97.5pct","p_value"
+"Public",1,"Hispanic",66.2,57.3,8.9,-4.8,4.7,4e-04
+"Public",1,"Black",20.6,18.8,1.8,-2.6,2.9,0.207
+"Public",1,"White",7.7,15.2,-7.5,-3.5,3.7,4e-04
+"Public",1,"Asian",3.5,5.6,-2.1,-1.4,1.5,0.0052
+"Public",1,"Other or two or more races",2,3.1,-1.1,-0.4,0.4,2e-04
+"Public",1,"Low income (free or reduced-price lunch)",78.9,68.6,10.4,-5.5,5.4,4e-04
+"Private",1,"Hispanic",38.7,17.6,21.1,-9.3,14.7,0.0048
+"Private",1,"Black",15.8,8.7,7.1,-5,9,0.0504
+"Private",1,"White",29,52.3,-23.3,-17.7,16.6,0.0076
+"Private",1,"Asian",8.4,12.9,-4.5,-9,14.1,0.509
+"Private",1,"Other or two or more races",8.1,8.5,-0.4,-4.4,5.8,0.873

@@ -87,8 +87,7 @@ Public and private schools compared, for both areas:
    It uses the county outlines and freeways that the two public school map
    scripts download, so run those first.
 
-Enrollment and student demographics of schools (downloaded, not yet used in
-the analysis):
+Enrollment and student demographics of schools:
 
 1. `scripts/download_public_school_characteristics.R` downloads, for the
    public schools of the three states, every column of the NCES layer that
@@ -102,6 +101,14 @@ the analysis):
    enrollment by grade, students by race and ethnicity, religious affiliation
    and kind of school. The files join to the private school locations on the
    school ID, `PPIN`.
+3. `scripts/houston_school_demographics_near_cbp.R` compares, for Harris
+   County, the students of schools within one mile of a plant with the
+   students of the other schools: race and ethnicity, and for public schools
+   the share eligible for free or reduced-price lunch. Figures are shares of
+   students in kindergarten to grade 12, so they are weighted by enrollment.
+   It writes four tables and a figure to `output/houston/`. Run it after the
+   Houston plant distance script, because it reads the plant locations from
+   its output.
 
 Gas stations as a placebo: how close are gas stations to schools, compared
 with the plants?

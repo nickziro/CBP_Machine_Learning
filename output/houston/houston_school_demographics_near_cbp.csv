@@ -1,0 +1,19 @@
+"kind","near_miles","side","schools","k12_students","pct_of_k12_students","pct_hispanic","pct_black","pct_white","pct_asian","pct_other","pct_low_income"
+"Public",0.5,"Within the distance of a plant",29,13803,1.7,75,18.2,4.1,1.4,1.4,84.8
+"Public",0.5,"Other schools",1103,817510,98.3,58,19,14.5,5.4,3,69.5
+"Public",1,"Within the distance of a plant",160,96844,11.6,66.2,20.6,7.7,3.5,2,78.9
+"Public",1,"Other schools",972,734469,88.4,57.3,18.8,15.2,5.6,3.1,68.6
+"Public",2,"Within the distance of a plant",504,326950,39.3,64.4,19.2,10.3,3.7,2.4,75.9
+"Public",2,"Other schools",628,504363,60.7,54.4,18.9,16.9,6.4,3.3,65.8
+"Private",0.5,"Within the distance of a plant",5,1201,2.6,21.6,7.5,44.8,16.6,9.5,
+"Private",0.5,"Other schools",233,45832,97.4,18.7,9.2,51.1,12.5,8.5,
+"Private",1,"Within the distance of a plant",19,2631,5.6,38.7,15.8,29,8.4,8.1,
+"Private",1,"Other schools",219,44402,94.4,17.6,8.7,52.3,12.9,8.5,
+"Private",2,"Within the distance of a plant",67,10936,23.3,25.5,11,50.9,6.1,6.6,
+"Private",2,"Other schools",171,36097,76.7,16.7,8.6,51,14.6,9.1,
+"Public and private",0.5,"Within the distance of a plant",34,15004,1.7,70.7,17.3,7.3,2.6,2,
+"Public and private",0.5,"Other schools",1336,863342,98.3,56,18.5,16.4,5.8,3.3,
+"Public and private",1,"Within the distance of a plant",179,99475,11.3,65.5,20.5,8.2,3.6,2.2,
+"Public and private",1,"Other schools",1191,778871,88.7,55,18.2,17.3,6,3.4,
+"Public and private",2,"Within the distance of a plant",571,337886,38.5,63.1,18.9,11.6,3.8,2.5,
+"Public and private",2,"Other schools",799,540460,61.5,51.9,18.2,19.2,7,3.7,

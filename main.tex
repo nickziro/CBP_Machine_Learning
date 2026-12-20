@@ -481,4 +481,95 @@ shorter than the one measured here.
   \label{fig:houston-placebo-ogim}
 \end{figure}
 
+\section{Who goes to school near a plant in Houston}
+
+The sections above ask how far plants are from schools. This section asks
+which students attend the schools that are near a plant. It covers all
+schools located in Harris County that have students in kindergarten to grade
+12: 1,132 public schools with 831,313 such students in 2024--25, and 238
+private schools with 47,033 in 2023--24. Prekindergarten students, and the 32
+public schools that have no others, are left out. A school is counted as near
+a plant if it lies within one mile of any of the 131 plants. Every figure is
+a share of students, so that a large school counts for more than a small one.
+
+Enrollment by race and ethnicity is from the National Center for Education
+Statistics: the Common Core of Data for public schools, which also gives the
+number of students eligible for free or reduced-price lunch, and the Private
+School Universe Survey for private schools, which has no measure of family
+income. Public schools report race and ethnicity for all their students
+together, prekindergarten included, so a public school's students in
+kindergarten to grade 12 are assumed to have the composition of the whole
+school. Prekindergarten is 5 percent of public enrollment in the county.
+
+About one student in nine attends a school within a mile of a plant: 11.6
+percent of public school students and 5.6 percent of private school students.
+Table~\ref{tab:demographics} and Figure~\ref{fig:demographics} compare them
+with the students of the other schools. In public schools near a plant, 66
+percent of students are Hispanic, against 57 percent elsewhere, and 8 percent
+are White, against 15 percent. Students eligible for free or reduced-price
+lunch are 79 percent near a plant and 69 percent elsewhere. The share of
+Black students is about the same, 21 and 19 percent. Private schools show the
+same direction with larger gaps, but from only 19 schools near a plant:
+Hispanic students are 39 percent there against 18 percent elsewhere, and
+White students 29 percent against 52 percent.
+
+To judge whether such gaps could arise by chance, the label ``near a plant''
+is reassigned at random among the schools of the same kind 5,000 times. For
+public schools the gaps for Hispanic, White and low-income students are far
+outside what the random reassignments give ($p < 0.001$), while the gap for
+Black students is not ($p = 0.21$). For private schools the gaps for Hispanic
+and White students are also outside the random range ($p = 0.005$ and
+$0.008$).
+
+\begin{table}[H]
+  \centering
+  \caption{Students in kindergarten to grade 12 in Harris County schools
+  within one mile of a concrete batch plant and in other schools (percent of
+  students).}
+  \label{tab:demographics}
+  \begin{tabular}{lrrrrrr}
+    \toprule
+    & \multicolumn{3}{c}{Public schools} & \multicolumn{3}{c}{Private schools} \\
+    \cmidrule(lr){2-4} \cmidrule(lr){5-7}
+    & Near & Other & $p$ & Near & Other & $p$ \\
+    \midrule
+    Schools                      & 160    & 972     &          & 19    & 219    & \\
+    Students                     & 96,844 & 734,469 &          & 2,631 & 44,402 & \\
+    \addlinespace
+    Hispanic                     & 66.2 & 57.3 & $<0.001$ & 38.7 & 17.6 & 0.005 \\
+    Black                        & 20.6 & 18.8 & 0.21     & 15.8 & 8.7  & 0.05 \\
+    White                        & 7.7  & 15.2 & $<0.001$ & 29.0 & 52.3 & 0.008 \\
+    Asian                        & 3.5  & 5.6  & 0.005    & 8.4  & 12.9 & 0.51 \\
+    Other or two or more races   & 2.0  & 3.1  & $<0.001$ & 8.1  & 8.5  & 0.87 \\
+    \addlinespace
+    Free or reduced-price lunch  & 78.9 & 68.6 & $<0.001$ &      &      & \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+The pattern does not depend on the one-mile limit. Among public schools,
+Hispanic students are 75 percent within half a mile of a plant and 64 percent
+within two miles, against 58 and 54 percent in the remaining schools. Put the
+other way round, 13.2 percent of Hispanic public school students and 12.6
+percent of Black students attend a school within a mile of a plant, against
+6.2 percent of White students and 7.6 percent of Asian students.
+
+These are differences in who attends schools near plants, and they say
+nothing about why. Plants and lower-income neighborhoods may both be found
+near freeways, rail lines and industrial land. Three further limitations
+apply. The private school survey is voluntary and covers perhaps three
+quarters of the county's private schools. Eligibility for free or
+reduced-price lunch is a rough measure of family income. And distance is
+measured to where a student goes to school, not to where the student lives.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{output/houston/houston_school_demographics_near_cbp.png}
+  \caption{Students in kindergarten to grade 12 in Harris County schools
+  within one mile of a concrete batch plant (orange) and in other schools
+  (gray), as a percent of students. Low income is eligibility for free or
+  reduced-price lunch, available for public schools only.}
+  \label{fig:demographics}
+\end{figure}
+
 \end{document}
