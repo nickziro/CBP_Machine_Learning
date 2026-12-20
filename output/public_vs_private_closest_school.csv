@@ -1,0 +1,3 @@
+"area","plants","public_schools_within_10mi","private_schools_within_10mi","median_closest_public_miles","median_closest_private_miles","mean_closest_public_miles","mean_closest_private_miles","plants_private_farther","pct_plants_private_farther","wilcoxon_p_private_farther","random_median_private_miles","random_median_low_2.5pct","random_median_high_97.5pct","p_median_random_labelling","random_mean_private_miles","p_mean_random_labelling","random_draws"
+"Houston",131,1452,322,0.837,2.299,0.957,2.458,119,90.8,1.49e-21,1.48,1.291,1.698,2e-04,1.752,2e-04,5000
+"Cook County",35,1891,572,0.465,0.792,0.546,0.935,29,82.9,5.36e-06,0.752,0.641,0.888,0.218,0.845,0.105,5000

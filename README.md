@@ -67,6 +67,22 @@ for Houston:
    closest school. On its first run it downloads county outlines and freeways
    from the Census Bureau (no key needed).
 
+Public and private schools compared, for both areas:
+
+1. `scripts/download_schools_nces.R` also downloads private school locations
+   (school year 2023-24) for the three states.
+2. The two distance scripts above also write, for each plant, its closest public
+   school and its closest private school side by side
+   (`*_cbp_closest_public_private.csv`), the private schools within 3 miles, and
+   the list of all schools within 10 miles of a plant.
+3. `scripts/compare_public_private_school_distances.R` compares the two
+   distances, draws the histograms, and writes
+   `output/public_vs_private_closest_school.csv`. Because public schools are
+   several times more numerous, the closest public school is nearer from almost
+   any point. The script therefore also reports how far the closest private
+   school would be if private schools were a random draw of all school
+   locations.
+
 The scripts need the R packages `jsonlite` and `sf`.
 
 `scripts/raw_data_dir.R` is not run on its own. The other scripts use it to

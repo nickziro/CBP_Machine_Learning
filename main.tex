@@ -195,4 +195,73 @@ around a plant covers a larger area.
   \label{fig:cook-hist}
 \end{figure}
 
+\section{Public and private schools}
+
+The sections above cover public schools, charter schools included. This
+section adds private schools and asks whether they are farther from concrete
+batch plants than public schools are. Private school locations are from the
+National Center for Education Statistics and cover the schools in its Private
+School Universe Survey for the 2023--24 school year. That survey is voluntary,
+so some private schools are missing, and the closest private school to a plant
+may in fact be nearer than the one found here. The file gives locations only,
+without enrollment or grades. It lists 239 private schools in Harris County
+and 426 in Cook County.
+
+For each plant, the distance to its closest public school and the distance to
+its closest private school are measured separately.
+Figures~\ref{fig:houston-pubpriv} and~\ref{fig:cook-pubpriv} show the two
+distributions on the same scales. In Houston the median plant is 0.84 miles
+from its closest public school and 2.30 miles from its closest private school.
+The closest private school is the farther of the two for 119 of the 131 plants
+(91 percent), and 40 plants have no private school within 3 miles. In Cook
+County the medians are 0.47 and 0.79 miles, and the closest private school is
+the farther one for 29 of the 35 active plants (83 percent). In both areas the
+difference is statistically significant in a paired signed-rank test.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{output/houston/houston_cbp_public_private_distance_hist.png}
+  \caption{Houston concrete batch plants: distance to the closest public
+  school (left) and to the closest private school (right).}
+  \label{fig:houston-pubpriv}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{output/cook/cook_cbp_public_private_distance_hist.png}
+  \caption{Active Cook County concrete batch plants: distance to the closest
+  public school (left) and to the closest private school (right).}
+  \label{fig:cook-pubpriv}
+\end{figure}
+
+\subsection{Allowing for the number of schools}
+
+This comparison alone does not show that private schools avoid plants. Public
+schools are far more numerous: within 10 miles of a plant there are 1,452
+public and 322 private schools in Houston, and 1,891 and 572 in Cook County.
+From almost any point, then, the closest public school is nearer than the
+closest private school, whether or not there is a plant there.
+
+To allow for this, the school locations are held fixed and the labels are
+reassigned at random. Among all schools within 10 miles of a plant, as many
+are drawn at random as there are private schools, and each plant's distance to
+the closest of the drawn schools is measured. Repeating this 5,000 times shows
+how far the closest private school would be if private schools were a random
+draw from all school locations.
+
+In Houston the random draws give a median distance of 1.48 miles, and 95
+percent of them lie between 1.29 and 1.70 miles. The actual median of 2.30
+miles is larger than in every one of the 5,000 draws. Private schools in
+Houston are therefore farther from plants than their smaller number explains.
+In Cook County the random draws give a median of 0.75 miles, with 95 percent
+between 0.64 and 0.89 miles, and the actual median of 0.79 miles is exceeded
+in 22 percent of the draws. There the gap between public and private schools
+is what the smaller number of private schools would produce by itself,
+although with only 35 plants a moderate difference could go undetected.
+
+This comparison shows whether private schools are farther from plants than
+other school locations are. It does not show why. Private schools may be
+concentrated in neighborhoods where plants are not located, for reasons
+unrelated to the plants.
+
 \end{document}
